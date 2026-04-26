@@ -1,0 +1,6 @@
+{
+  "name": "DevPort - Professional Portfolio Generator",
+  "description": "Generate a premium, responsive software engineer portfolio from your resume using AI. Modern design with scroll animations and interactive sections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Resume Parsing", "Portfolio Generation", "Responsive Design"]
+}
